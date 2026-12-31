@@ -8,7 +8,7 @@ st.set_page_config(page_title="Student Performance Dashboard", page_icon="🎓",
 st.title("🎓 Student Performance Dashboard")
 st.caption("Explore student exam scores, compare groups, and discover performance patterns.")
 
-DATA_PATH = Path(__file__).parent / "data" / "StudentsPerformance.csv"
+DATA_PATH = Path(__file__).parent / "StudentsPerformance.csv"
 
 @st.cache_data
 def load_data(file_bytes=None):
